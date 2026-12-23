@@ -1,6 +1,6 @@
 import os
 
-# One hero, one texture, one bite: maple butter, caramel lace, pancake yolk.
+# Hero+texture+bite: maple butter, caramel lace, pancake yolk.
 TEXT = (
     "Melt 1 tablespoon maple butter, crack in one egg, fry 2 "
     "minutes: caramel lace crisps the edges and the jammy yolk "
